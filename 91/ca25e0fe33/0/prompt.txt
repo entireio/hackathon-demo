@@ -1,0 +1,31 @@
+frontend-slides Build a 3-slide pitch deck for Entire — save as slides.html.                                            
+                                                                                                                           
+  HEADLINE (slide 1): "A new developer platform for the agentic era."                                                      
+    - Orange accent on "agentic era"                                                                                       
+    - Subnote: team of 30 building agent-native Git repositories + a new developer                                         
+      lifecycle for agentic coding, shipping this summer. We started with the Entire CLI.                                  
+                                                                                                                           
+  SLIDE 2 — the problem: AI helps you move faster but makes work harder to follow.                                         
+  Files change, prompts evolve, sessions branch, and simple questions get hard:                                            
+  what changed, which version mattered, how did we get here?                                                               
+    - Visualize this with a fake `git log` where each commit is tagged with a                                              
+      different agent session (claude-xxx, cursor-xx, codex-xx, gemini-x), each                                            
+      colored with a different accent — so the history *looks* unreadable.                                                 
+                                                                                                                           
+  SLIDE 3 — the resolution: Entire connects agent work to Git so the process                                               
+  doesn't disappear into terminal scrollback.                                                                              
+                                                                                                                           
+  STYLE — non-negotiable:                                                                                                  
+    - Dark CLI-native aesthetic. The whole page lives inside a fake terminal window.
+    - Persistent chrome: top bar with macOS traffic lights + title `~/entire/pitch — zsh`,                                 
+      bottom status bar with `NORMAL` mode indicator + live scroll percentage.                                             
+      This chrome stays fixed across all three slides.                                                                     
+    - Entire.io branding: orange #FE6E00 as the primary accent, on a near-black                                            
+      (#0A0A0A) background. Agent-session colors: green, blue, violet, cyan, amber.                                        
+    - Fonts: Geist for sans, JetBrains Mono for code / terminal elements.                                                  
+    - Vibe: energized, confident, not corporate.                                                                           
+                                                                                                                           
+  NAVIGATION — scroll-based, not click-based. Each slide is a full-height section.                                         
+  Also support keyboard: `j`/`k`, arrow keys, and `1`/`2`/`3` to jump.
+                                                                                                                           
+  Single self-contained HTML file. No build step.
