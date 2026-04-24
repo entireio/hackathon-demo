@@ -1,0 +1,51 @@
+{
+  "cli_version": "0.5.5",
+  "checkpoint_id": "445e4ba3807d",
+  "session_id": "3cf4e807-70f3-4684-ab7f-60a2e052b282",
+  "strategy": "manual-commit",
+  "created_at": "2026-04-24T18:38:20.45079Z",
+  "branch": "main",
+  "checkpoints_count": 0,
+  "files_touched": [
+    "go.mod",
+    "hello.go"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-opus-4-7[1m]",
+  "turn_id": "89c1661d9250",
+  "token_usage": {
+    "input_tokens": 16,
+    "cache_creation_tokens": 16909,
+    "cache_read_tokens": 226920,
+    "output_tokens": 3105,
+    "api_call_count": 7
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-04-24T18:38:20.44771Z",
+    "agent_lines": 20,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 20,
+    "total_lines_changed": 20,
+    "agent_percentage": 100,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 175,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".claude/agents/entire-search.md": 25,
+        ".claude/settings.json": 84,
+        ".codex/agents/entire-search.toml": 23,
+        ".codex/config.toml": 3,
+        ".codex/hooks.json": 40
+      }
+    }
+  ]
+}

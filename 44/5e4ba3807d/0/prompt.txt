@@ -1,0 +1,2 @@
+Add a file called hello.go with a small Go program that prints "Hello from the Entire hackathon" and accepts an optional -name flag that changes the greeting to "Hello <name>,
+  welcome to the Entire hackathon". Add a go.mod too. Then commit with message "Add hello.go CLI with optional name flag"
