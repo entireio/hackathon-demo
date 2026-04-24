@@ -1,0 +1,5 @@
+Update the README.md with:
+  - A short description of the repo as the demo used for the Entire hackathon pitch                                                                                                 
+  - A "What's in this repo" section listing slides.html                                                                                                                             
+  - A "How this was built" section saying every commit is tracked by Entire so you can come back and see the agent sessions behind the code                                         
+  Then commit with message "Flesh out README with project context"
